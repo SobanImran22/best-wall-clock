@@ -31,7 +31,7 @@ const PORT = process.env.PORT || 5000;
 // Middleware configuration
 app.use(
   cors({
-    origin: "https://best-wall-clocks.netlify.app",
+    origin: "https://website-for-ecom.netlify.app",
     methods: ["GET", "POST", "DELETE", "PUT"],
     allowedHeaders: [
       "Content-Type",
